@@ -31,6 +31,28 @@ Supports silent direct printing from authorized web applications to:
 
 ---
 
+## License FAQ
+
+1. **What is free out of the box?**
+   `PrintServices.exe` includes a built-in **50-print Auto-Trial** with no login, account, or serial key required.
+2. **How do I get a paid Serial Key (`PS1-...`)?**
+   1. Install and run `PrintServices.exe` on your Windows PC, then copy your **Device Machine ID** (`PSHW-XXXX-XXXX-XXXX-XXXX`) from **Extension -> Settings -> License & Activation** (or run `PrintServices.exe --machine-id`).
+   2. Choose your preferred plan: **Monthly (30 days)**, **Custom timed duration**, **Annual (365 days)**, or **Permanent (Lifetime)**.
+   3. Send your **Device Machine ID** and selected plan to order a serial key:
+      - **WhatsApp:** [+62 823-5055-0603](https://wa.me/6282350550603) (`+6282350550603`)
+      - **Email:** [abydzakiyyah@gmail.com](mailto:abydzakiyyah@gmail.com)
+   4. Once you receive your `PS1-...` key, paste it into **Extension -> Settings -> License & Activation -> Activate** (or run `PrintServices.exe --activate "PS1-..."`).
+3. **Can one serial key be used on multiple PCs?**
+   No. Each serial key is cryptographically bound offline to one PC's **Device Machine ID** (`PSHW-...`). Separate PCs require separate serial keys.
+4. **Does license activation require an internet connection?**
+   No. Verification uses offline ECDSA P-256 cryptography built into `PrintServices.exe` — it works on offline or isolated LAN systems.
+5. **What happens when Auto-Trial or a timed license expires?**
+   Printing returns `TRIAL_EXHAUSTED` or `LICENSE_EXPIRED` while keeping all settings, whitelists, and print history intact. Activating a new or renewal serial key resumes printing immediately.
+6. **Will reinstalling `PrintServices.exe` or updating the extension reset my license?**
+   No. License and Auto-Trial quota state are preserved locally inside Windows DPAPI-sealed storage (`%ProgramData%\PrintServices\license.dat` and local vault entries). *(On timed plans, keep the Windows system date/time accurate to avoid `LICENSE_CLOCK_TAMPERED`.)*
+
+---
+
 ## CLI Reference
 
 ```text
@@ -64,8 +86,8 @@ PrintServices.exe --version            Show version
 - **File:** `PrintServices.exe`
 - **Version:** `1.0.0.0` (Windows x64)
 - **Config:** `Release`
-- **Size:** `750,080` bytes
-- **SHA-256:** `1177BF593D360EE83EF022E1CB4179453AAB1B8C81F0F032F698D70F08CC9E77`
+- **Size:** `758,784` bytes
+- **SHA-256:** `412974F44B895AE9F96919ED0D8DA2F7DBCB5FB1CDC08FC976209A06ED33CA63`
 
 Verify in PowerShell:
 ```powershell
