@@ -25,7 +25,7 @@ All configuration and runtime data remain on your own device:
 - **Optional Temporary Print Archive:**
   - Disabled by default (`saveTemporary: false`). Files are saved to your local folder only when you explicitly turn on *Save Temporary* in Settings, and automatically cleaned based on your configured retention interval.
 - **Offline License & Auto-Trial State (`PrintServices.exe`):**
-  - Serial keys (`PS1-...`), hardware Machine IDs (`PSHW-...`), and Auto-Trial print counters are processed and sealed offline on Windows using DPAPI (`%ProgramData%\PrintServices\license.dat` and local Windows Registry/vault entries) without external activation or phone-home servers.
+  - Serial keys (`PS1-...`), device Machine IDs (`PSHW-...`), and Auto-Trial print counters are processed offline and stored locally in encrypted form on your Windows device without external activation or phone-home servers.
   - Webpages on whitelisted domains never receive your serial key or Machine ID; only non-identifying license quota/tier status (`valid`, `tier`, `status_code`, usage counts, and expiry summary) is returned via `window.PrintServices`.
 
 ## 4. Browser Permissions Explained

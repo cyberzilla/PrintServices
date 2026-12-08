@@ -43,13 +43,13 @@ Supports silent direct printing from authorized web applications to:
       - **Email:** [abydzakiyyah@gmail.com](mailto:abydzakiyyah@gmail.com)
    4. Once you receive your `PS1-...` key, paste it into **Extension -> Settings -> License & Activation -> Activate** (or run `PrintServices.exe --activate "PS1-..."`).
 3. **Can one serial key be used on multiple PCs?**
-   No. Each serial key is cryptographically bound offline to one PC's **Device Machine ID** (`PSHW-...`). Separate PCs require separate serial keys.
+   No. Each serial key is bound offline to one PC's **Device Machine ID** (`PSHW-...`). Separate PCs require separate serial keys.
 4. **Does license activation require an internet connection?**
-   No. Verification uses offline ECDSA P-256 cryptography built into `PrintServices.exe` — it works on offline or isolated LAN systems.
+   No. License verification runs 100% offline inside `PrintServices.exe` — it works on offline or isolated LAN systems.
 5. **What happens when Auto-Trial or a timed license expires?**
    Printing returns `TRIAL_EXHAUSTED` or `LICENSE_EXPIRED` while keeping all settings, whitelists, and print history intact. Activating a new or renewal serial key resumes printing immediately.
 6. **Will reinstalling `PrintServices.exe` or updating the extension reset my license?**
-   No. License and Auto-Trial quota state are preserved locally inside Windows DPAPI-sealed storage (`%ProgramData%\PrintServices\license.dat` and local vault entries). *(On timed plans, keep the Windows system date/time accurate to avoid `LICENSE_CLOCK_TAMPERED`.)*
+   No. License and Auto-Trial quota state remain securely stored in encrypted form on the local Windows device across updates and reinstalls. *(On timed plans, keep the Windows system date and time accurate.)*
 
 ---
 
@@ -86,8 +86,8 @@ PrintServices.exe --version            Show version
 - **File:** `PrintServices.exe`
 - **Version:** `1.0.0.0` (Windows x64)
 - **Config:** `Release`
-- **Size:** `758,784` bytes
-- **SHA-256:** `412974F44B895AE9F96919ED0D8DA2F7DBCB5FB1CDC08FC976209A06ED33CA63`
+- **Size:** `819,712` bytes
+- **SHA-256:** `17989A10157C6D09192CD736AF879786D01195DDD62B24CD304AFECEFDCBE033`
 
 Verify in PowerShell:
 ```powershell
