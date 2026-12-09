@@ -86,8 +86,8 @@ PrintServices.exe --version            Show version
 - **File:** `PrintServices.exe`
 - **Version:** `1.0.0.0` (Windows x64)
 - **Config:** `Release`
-- **Size:** `819,712` bytes
-- **SHA-256:** `17989A10157C6D09192CD736AF879786D01195DDD62B24CD304AFECEFDCBE033`
+- **Size:** `1,060,352` bytes
+- **SHA-256:** `D1D1D532406975BC0BA62D6911D080EC1005FD623187A4A6110B86EDC8465E61`
 
 Verify in PowerShell:
 ```powershell
